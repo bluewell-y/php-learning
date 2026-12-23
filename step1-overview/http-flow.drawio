@@ -1,0 +1,47 @@
+<mxfile host="65bd71144e">
+    <diagram id="zhx7V1HYHUGSNZy9ux-e" name="ページ-1">
+        <mxGraphModel dx="1088" dy="694" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-117" edge="1" parent="1" source="g0LrjIa7bi5Af1Y498OZ-1" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="g0LrjIa7bi5Af1Y498OZ-5" value="振り分ける">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ルーティング" vertex="1">
+                    <mxGeometry height="60" width="140" x="310" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-115" edge="1" parent="1" source="g0LrjIa7bi5Af1Y498OZ-2" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="g0LrjIa7bi5Af1Y498OZ-1" value="POST /items">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ブラウザ" vertex="1">
+                    <mxGeometry height="60" width="140" x="40" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="データベース" vertex="1">
+                    <mxGeometry height="60" width="140" x="850" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ItemsController#index" vertex="1">
+                    <mxGeometry height="60" width="140" x="570" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-118" edge="1" parent="1" source="g0LrjIa7bi5Af1Y498OZ-5" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="g0LrjIa7bi5Af1Y498OZ-3" value="INSERT">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-119" edge="1" parent="1" source="g0LrjIa7bi5Af1Y498OZ-5" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=0;curved=0;" target="g0LrjIa7bi5Af1Y498OZ-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="640" y="100"/>
+                            <mxPoint x="110" y="100"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-120" connectable="0" parent="g0LrjIa7bi5Af1Y498OZ-119" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="/ へ行き直して（302）" vertex="1">
+                    <mxGeometry relative="1" x="-0.3306" y="-1" as="geometry">
+                        <mxPoint x="-99" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="g0LrjIa7bi5Af1Y498OZ-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ItemsController#create" vertex="1">
+                    <mxGeometry height="60" width="140" x="570" y="120" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
